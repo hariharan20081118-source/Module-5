@@ -12,8 +12,10 @@ To write a Python program that creates a **Student** class with a **default cons
 
 ## 🧾 Program
 
-Add code here
+<img width="782" height="217" alt="736602403-e78928b2-1c35-4e3a-9c53-fe48199b120f" src="https://github.com/user-attachments/assets/b38bdfa8-90d0-451e-af3a-055398550f75" />
 
 ## Output
+<img width="415" height="306" alt="736602500-dacff7e3-4c7e-411d-9d02-07daa861f880" src="https://github.com/user-attachments/assets/ed0e25dd-0aa5-4db8-b141-ced3d62fd13d" />
 
 ## Result
+Thus, the NumPy program to sort the elements in each column of a 2D array in ascending order was written and executed successfully, and the output was verified.
