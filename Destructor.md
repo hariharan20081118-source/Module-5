@@ -21,9 +21,12 @@ The program defines a class `Demo` with:
    - Create an instance of the `Demo` class.
    - Delete the object using the `del` keyword.
 ## Program
-Add code Here
+
+<img width="542" height="181" alt="736603400-87244c10-d9a7-469e-8a76-3c698918974c" src="https://github.com/user-attachments/assets/da04638c-80ad-4b35-8981-1594f2f40fd5" />
 
 ## 🧪 Output
+<img width="320" height="62" alt="736603490-2d3b9197-f84f-48f9-b877-6c2e6aa23a23" src="https://github.com/user-attachments/assets/b9d2c5de-0d2d-4616-8c5a-e027de96ba52" />
 
 ## Result
 
+Thus, the NumPy program to find the indices where elements of x are greater than or equal to the corresponding elements of y was written and executed successfully, and the output was verified.
