@@ -26,7 +26,11 @@ To write a Python program that uses multilevel inheritance to get and display a 
    - Print all details using class methods.
 
 ## Program
-Add code here
+<img width="766" height="300" alt="736605464-79013a20-c066-42b2-9ec7-73fb034bc39b" src="https://github.com/user-attachments/assets/f7247df3-313d-4fcb-95a0-629d6cf68067" />
+
 
 ## Sample Output
+<img width="600" height="181" alt="736605635-e116fc00-5828-4b56-b007-63297a530236" src="https://github.com/user-attachments/assets/0df98373-b2d3-4baa-a1a8-1ec48bfe32fe" />
 
+## Result
+Thus, the Pandas program to create and display a DataFrame with custom index labels was written and executed successfully, and the output was verified.
